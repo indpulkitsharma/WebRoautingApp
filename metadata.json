@@ -1,0 +1,6 @@
+{
+  "name": "Weather-Aware Truck Routing",
+  "description": "Django REST Framework and PostgreSQL backend architecture for Weather-Aware Truck Routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
