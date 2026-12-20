@@ -177,3 +177,10 @@ LOGGING = {
         "level": env("DJANGO_LOG_LEVEL", default="INFO"),
     },
 }
+
+# Mapbox API Configuration (Phase 2 - Routing & Geocoding)
+MAPBOX_ACCESS_TOKEN = env("MAPBOX_ACCESS_TOKEN", default="").strip()
+MAPBOX_GEOCODING_BASE_URL = "https://api.mapbox.com/search/geocode/v6/forward"
+MAPBOX_DIRECTIONS_BASE_URL = "https://api.mapbox.com/directions/v5/mapbox/driving"
+MAPBOX_REQUEST_TIMEOUT_SECONDS = env.int("MAPBOX_REQUEST_TIMEOUT_SECONDS", default=10)
+MAPBOX_MAX_ALTERNATIVE_ROUTES = 3
